@@ -4,7 +4,7 @@ Like most open source Rust packages, Pinto is available on [Crates.io](https://c
 
 ```toml
 [dependencies]
-pinto = "0.4"
+pinto = "0.6"
 ```
 
 The next time you build your project with `cargo`, Pinto will be downloaded and ready for use.
